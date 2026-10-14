@@ -1,4 +1,18 @@
-**[Accueil · Home](Home)**
+**[Home · Accueil ](Accueil )**
+
+**🇬🇧 English**
+- [Overview](EN-Overview)
+- [Installation](EN-Installation)
+- [Getting started](EN-Getting-started)
+- [Progress circles](EN-Circles)
+- [Progress bars](EN-Bars)
+- [How the program reads the series](EN-Reading-the-series)
+- [Putting the images back into the display](EN-Putting-back-into-the-display)
+- [Command line](EN-Command-line)
+- [Troubleshooting](EN-Troubleshooting)
+- [Frequently asked questions](EN-FAQ)
+- [License and contacts](EN-License-and-contacts)
+
 
 **🇫🇷 Français**
 - [Présentation](FR-Presentation)
@@ -13,15 +27,3 @@
 - [Questions fréquentes](FR-FAQ)
 - [Licence et contacts](FR-Licence-et-contacts)
 
-**🇬🇧 English**
-- [Overview](EN-Overview)
-- [Installation](EN-Installation)
-- [Getting started](EN-Getting-started)
-- [Progress circles](EN-Circles)
-- [Progress bars](EN-Bars)
-- [How the program reads the series](EN-Reading-the-series)
-- [Putting the images back into the display](EN-Putting-back-into-the-display)
-- [Command line](EN-Command-line)
-- [Troubleshooting](EN-Troubleshooting)
-- [Frequently asked questions](EN-FAQ)
-- [License and contacts](EN-License-and-contacts)
